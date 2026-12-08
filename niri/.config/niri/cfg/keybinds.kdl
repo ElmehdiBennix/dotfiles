@@ -1,27 +1,33 @@
 binds {
 
-    // --- Dynamic Slot 1 (Mod + A) ---
+    // --- Nirius special workspaces / scratchpads ---
+    // Mod+A/S/D toggles the matching hidden app as a floating overlay.
+    // Mod+Shift+A/S/D sends the focused app to that hidden scratchpad.
+    // First send an app with Mod+Shift+A/S/D; then recall it with Mod+A/S/D.
+
+    Mod+Z {
+        spawn "nirius" "scratchpad-show-all"
+    }
+
     Mod+A {
-        spawn "sh" "-c" "niri-scratchpad create 1 --as-float"
+        spawn "/home/rambeau/dotfiles/niri/.config/niri/scripts/special-workspace.sh" "toggle" "A"
     }
     Mod+Shift+A {
-        spawn "sh" "-c" "niri-scratchpad delete 1 && niri msg action toggle-window-floating"
+        spawn "/home/rambeau/dotfiles/niri/.config/niri/scripts/special-workspace.sh" "remove" "A"
     }
 
-    // --- Dynamic Slot 2 (Mod + S) ---
     Mod+S {
-        spawn "sh" "-c" "niri-scratchpad create 2 --as-float"
+        spawn "/home/rambeau/dotfiles/niri/.config/niri/scripts/special-workspace.sh" "toggle" "S"
     }
     Mod+Shift+S {
-        spawn "sh" "-c" "niri-scratchpad delete 2 && niri msg action toggle-window-floating"
+        spawn "/home/rambeau/dotfiles/niri/.config/niri/scripts/special-workspace.sh" "remove" "S"
     }
 
-    // --- Dynamic Slot 3 (Mod + D) ---
     Mod+D {
-        spawn "sh" "-c" "niri-scratchpad create 3 --as-float"
+        spawn "/home/rambeau/dotfiles/niri/.config/niri/scripts/special-workspace.sh" "toggle" "D"
     }
     Mod+Shift+D {
-        spawn "sh" "-c" "niri-scratchpad delete 3 && niri msg action toggle-window-floating"
+        spawn "/home/rambeau/dotfiles/niri/.config/niri/scripts/special-workspace.sh" "remove" "D"
     }
 
     // ────────────── Niri Keybindings ──────────────

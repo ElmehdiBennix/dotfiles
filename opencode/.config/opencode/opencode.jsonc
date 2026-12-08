@@ -1,4 +1,23 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugins": ["@opeoginni/opencode-copilot-auto"],
+  // "plugins": ["@opeoginni/opencode-copilot-auto"],
+
+  // Local Unsloth Studio, published by the HomeLab Compose stack.
+  // The API key is read from UNSLOTH_STUDIO_AUTH_TOKEN, sourced by .zshenv
+  // from ~/.config/unsloth/env.
+  "providers": {
+    "unsloth": {
+      "name": "Unsloth Studio",
+      "env": ["UNSLOTH_STUDIO_AUTH_TOKEN"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8000/v1"
+      },
+      "models": {
+        "default": {
+          "name": "Unsloth (loaded model)"
+        }
+      }
+    }
+  }
 }

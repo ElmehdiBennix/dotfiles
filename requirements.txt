@@ -4,7 +4,6 @@ wwwwwwwwwwwwwwwwwwwwwwwwwwwwww# ================================================
 zsh                          # The shell
 fastfetch                    # System information display
 btop                         # Resource monitor with TUI
-nvtop                        # GPU task monitor
 tmux                         # Terminal multiplexer
 stow                         # Secure dotfile management
 eza                          # Modern replacement for 'ls'
@@ -17,21 +16,19 @@ fzf                          # Command-line fuzzy finder
 jq                           # Command-line JSON processor
 yazi                         # file manager
 tldr
-
-ncdu                         # Intuitive version of 'du'
+gdu                         # Intuitive version of 'du'
+nvtop                        # GPU task monitor
 
 
 sysfs-utils
 foliate
 coolercontrol
-adw-gtk-theme f
+adw-gtk-theme
 
 xorg-xhost
 proton-vpn-gtk-app
 tailscale
 logseq
-
-| timer and clock and add desktop enty for windows reboot
 
 # =============================================================================
 # DEVELOPMENT STACK
@@ -56,7 +53,6 @@ python-pipx                  # Install and run Python applications in isolated e
 posting                      # TUI HTTP API client (Postman alternative)
 openCode                     # Open source code editor
 openclaw                     # Open source game engine reimplementation
-downgrade
 cloudflared
 
 # =============================================================================
@@ -80,7 +76,7 @@ wiremix                      # Terminal UI for Audio (PipeWire/Pulse)
 
 nirimon                      # Dynamic monitor management tool or TUI alternative
 nirinit
-niri-scratchpad-rs
+nirius
 
 # =============================================================================
 # THEMES & FONTS (all good)
@@ -122,8 +118,6 @@ nautilus                     # GNOME file manager
 file-roller                  # Archive manager for GNOME
 sushi                        # Quick previewer for Nautilus
 zen-browser                  # High-performance privacy-focused browser
-obsidian                     # Markdown-based knowledge base
-qview                        # Minimalist and fast image viewer
 mpv                          # Command line video player
 
 
@@ -134,7 +128,7 @@ gvfs-mtp                     # Virtual filesystem implementation for MTP (Androi
 
 # General Apps
 stremio                      # Video streaming center
-vivaldi                      # Feature-rich web browser
+helix
 vesktop                      # Custom Discord client with Vencord
 spotube                      # Open source Spotify client
 android-studio               # Integrated Development Environment for Android
@@ -252,9 +246,6 @@ Hashcat                      # Advanced password recovery utility
 # =============================================================================
 # NVIDIA & HARDWARE
 # =============================================================================
-msi-ec-dkms-git              # Kernel driver for MSI Embedded Controller
-mcontrolcenter-bin           # GUI for MSI laptop hardware settings
-supergfxctl                  # GPU switching utility (Laptop specific)
 
 egl-wayland
 libva-nvidia-driver
@@ -267,3 +258,5 @@ libappindicator
 
 tui keyboard               # On-screen keyboard for Wayland
 dashboard scipt for pomodor and calender and todo etc
+
+| timer and clock and add desktop enty for windows reboot

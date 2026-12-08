@@ -2,10 +2,10 @@
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Miscellaneous#spawn-sh-at-startup
 
     spawn-at-startup "awww-daemon"
+    spawn-at-startup "niriusd"
     spawn-at-startup "noctalia"
     spawn-at-startup "vicinae" "server"
 
     spawn-at-startup "udiskie"
-    spawn-at-startup "niri-scratchpad" "daemon"
-    spawn-at-startup "nirinit"
+    
     // spawn-at-startup "~/.config/niri/scripts/ProgramAutoStart.sh"

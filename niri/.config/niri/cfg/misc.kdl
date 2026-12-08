@@ -11,8 +11,8 @@
     }
 
     cursor {
-        xcursor-theme "capitaine-cursors"
-        xcursor-size 24
+        xcursor-theme "Bibata-Modern-Ice"
+        xcursor-size 16
     }
 
     blur {
@@ -25,6 +25,12 @@
     debug {
         // Allows notification actions and window activation from Noctalia.
         honor-xdg-activation-with-invalid-serial
+
+        // Workaround for fullscreen games freezing on NVIDIA until alt-tab.
+        // niri 26.04 lacks linux-drm-syncobj-v1 (explicit sync), so direct
+        // scanout of a gamescope/Proton buffer can stall. Compositing every
+        // frame avoids that. Remove once niri ships explicit sync.
+        disable-direct-scanout
     }
 
     hotkey-overlay {

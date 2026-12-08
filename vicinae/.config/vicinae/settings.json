@@ -11,8 +11,14 @@
 {
    "$schema": "https://vicinae.com/schemas/config.json",
    "close_on_focus_loss": false,
+   "wrap_navigation": false,
+   "encrypt_sensitive_data": true,
    "search_files_in_root": true,
+   "tray": {
+      "enabled": false
+   },
    "font": {
+      "rendering": "native",
       "normal": {
          "family": "JetBrainsMono Nerd Font Propo",
          "size": 10.5
@@ -21,7 +27,7 @@
    "theme": {
       "dark": {
          "name": "noctalia",
-         "icon_theme": "Colloid-Grey"
+         "icon_theme": "Colloid"
       }
    },
    "telemetry": {
@@ -30,6 +36,13 @@
    "launcher_window": {
       "opacity": 0.9,
       "client_side_decorations": {
+         "enabled": false
+      },
+      "compact_mode": {
+         "enabled": false
+      },
+      "floating_status_bar": true,
+      "layer_shell": {
          "enabled": true
       }
    },
@@ -61,10 +74,34 @@
             }
          }
       },
+      "browser-extension": {
+         "enabled": false,
+         "entrypoints": {
+            "browse-tabs": {
+               "enabled": false
+            },
+            "shortcut-active-tab": {
+               "enabled": false
+            }
+         }
+      },
       "clipboard": {
          "enabled": true,
          "preferences": {
-            "monitoring": true
+            "monitoring": true,
+            "ignorePasswords": true,
+            "preserveTagged": true,
+            "ignoredApps": [],
+            "evictionThreshold": "604800",
+            "eraseOnStartup": false
+         },
+         "entrypoints": {
+            "clear": {
+               "enabled": false
+            },
+            "clear-history": {
+               "enabled": false
+            }
          }
       },
       "core": {
@@ -75,11 +112,23 @@
             "documentation": {
                "enabled": false
             },
+            "open-config-file": {
+               "enabled": false
+            },
+            "open-default-config": {
+               "enabled": false
+            },
             "report-bug": {
+               "enabled": false
+            },
+            "search-tray": {
                "enabled": false
             },
             "settings": {
                "enabled": true
+            },
+            "show-logs": {
+               "enabled": false
             },
             "sponsor": {
                "enabled": false
@@ -87,20 +136,96 @@
          }
       },
       "developer": {
-         "enabled": true
+         "enabled": false,
+         "entrypoints": {
+            "create": {
+               "enabled": false
+            }
+         }
+      },
+      "files": {
+         "entrypoints": {
+            "search": {
+               "enabled": false
+            }
+         }
+      },
+      "media": {
+         "entrypoints": {
+            "now-playing": {
+               "enabled": true
+            },
+            "play-pause": {
+               "enabled": false
+            },
+            "volume-0": {
+               "enabled": false
+            },
+            "volume-100": {
+               "enabled": false
+            },
+            "volume-25": {
+               "enabled": false
+            },
+            "volume-50": {
+               "enabled": false
+            },
+            "volume-75": {
+               "enabled": false
+            },
+            "volume-down": {
+               "enabled": false
+            },
+            "volume-up": {
+               "enabled": false
+            }
+         }
+      },
+      "power": {
+         "entrypoints": {
+            "soft-reboot": {
+               "enabled": false
+            }
+         }
       },
       "raycast-compat": {
          "enabled": true
       },
+      "snippets": {
+         "preferences": {
+            "enabled": true,
+            "undo": true,
+            "layout": "",
+            "prePasteDelay": "0",
+            "keyDelay": "2"
+         }
+      },
       "system": {
          "entrypoints": {
             "browse-apps": {
-               "enabled": true
+               "enabled": true,
+               "preferences": {
+                  "sortAlphabetically": true,
+                  "showHidden": false
+               }
             }
          }
       },
       "theme": {
          "enabled": false
+      },
+      "wm": {
+         "entrypoints": {
+            "switch-windows": {
+               "enabled": false
+            },
+            "switch-workspaces": {
+               "enabled": false
+            },
+            "toggle-fullscreen": {
+               "enabled": true
+            }
+         }
       }
    }
 }

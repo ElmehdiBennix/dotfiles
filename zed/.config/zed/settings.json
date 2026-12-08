@@ -2,6 +2,12 @@
   // ##########################################################
   // THEME & APPEARANCE
   // ##########################################################
+  "disable_ai": true,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
   "ssh_connections": [
     {
       "host": "192.168.1.4",
@@ -35,7 +41,7 @@
   "theme": {
     "mode": "dark",
     "light": "One Light",
-    "dark": "JetBrains Islands Dark",
+    "dark": "Ayu Dark",
   },
   "theme_overrides": {
     "JetBrains Islands Dark": {

@@ -13,6 +13,10 @@ export XDG_CACHE_HOME=${XDG_CACHE_HOME:-$HOME/.cache}
 # Force ZDOTDIR to our custom location
 export ZDOTDIR=$XDG_CONFIG_HOME/zsh
 
+# Local Unsloth Studio API key for OpenCode and CLI clients.
+# The file is created manually; see nixos/HomeLab/README.md.
+[[ -f $HOME/.config/unsloth/env ]] && source $HOME/.config/unsloth/env
+
 # Ensure path arrays do not contain duplicates.
 typeset -gU path fpath
 
