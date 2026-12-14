@@ -1,1 +1,17 @@
 **/colors.css
+
+# Machine-local credentials and generated service config.
+/zdotdir/.config/zsh/.zshrc.d/.secrets.zsh
+/opencode/.config/opencode/service.json
+
+# Generated palette/theme artifacts (Noctalia/Matugen/QT/Gtk/Niri/OpenCode).
+**/noctalia.css
+**/noctalia.conf
+**/matugen.json
+**/themes/noctalia
+**/noctalia.kdl
+
+# Generated Zed/GTK/QT theme variants when they are not source-controlled snapshots.
+**/*-generated*.css
+**/*-generated*.json
+**/*-generated*.qss

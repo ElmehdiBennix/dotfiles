@@ -2,5 +2,34 @@
   "$schema": "https://opencode.ai/v2/cli.json",
   "theme": {
     "name": "system"
+  },
+  "animations": true,
+  "prompt": {
+    "editor": true,
+    "paste": "compact",
+    "hints": true
+  },
+  "session": {
+    "sidebar": "hide",
+    "scrollbar": false,
+    "image_preview": false,
+    "markdown": "rendered",
+    "thinking": "hide",
+    "tps": true,
+    "new_location": "launch",
+    "permissions": "prompt",
+    "submit_scroll": "bottom"
+  },
+  "tabs": {
+    "mode": "on",
+    "scope": "global",
+    "layout": "horizontal",
+    "indicators": "status"
+  },
+  "diffs": {
+    "source": "branch",
+    "wrap": "word",
+    "tree": true,
+    "view": "auto"
   }
 }

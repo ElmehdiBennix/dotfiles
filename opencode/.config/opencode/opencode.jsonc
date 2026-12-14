@@ -1,10 +1,20 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  // "plugins": ["@opeoginni/opencode-copilot-auto"],
+  "default_agent": "build",
 
-  // Local Unsloth Studio, published by the HomeLab Compose stack.
-  // The API key is read from UNSLOTH_STUDIO_AUTH_TOKEN, sourced by .zshenv
-  // from ~/.config/unsloth/env.
+  // Use project-local formatters when the repository provides them.
+  "formatter": true,
+
+  // Keep high-impact operations explicit without prompting for routine work.
+  "permissions": [
+    { "action": "shell", "resource": "git push *", "effect": "ask" },
+    { "action": "shell", "resource": "git reset --hard *", "effect": "ask" },
+    { "action": "shell", "resource": "git clean *", "effect": "ask" },
+    { "action": "shell", "resource": "rm -rf *", "effect": "ask" }
+  ],
+
+  // Local Unsloth Studio from the HomeLab stack. Keep the token in the server
+  // environment; .zshenv.local loads it from ~/.config/unsloth/env.
   "providers": {
     "unsloth": {
       "name": "Unsloth Studio",

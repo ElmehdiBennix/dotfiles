@@ -6,32 +6,8 @@
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
-    "anthropic_retention": false
+    "anthropic_retention": false,
   },
-  "ssh_connections": [
-    {
-      "host": "192.168.1.4",
-      "username": "rambeau",
-      "args": [],
-      "projects": [
-        {
-          "paths": [
-            "/etc"
-          ]
-        },
-        {
-          "paths": [
-            "/etc/nixos"
-          ]
-        },
-        {
-          "paths": [
-            "/home/rambeau"
-          ]
-        }
-      ]
-    }
-  ],
   "show_edit_predictions": false,
   "auto_update": false,
   "edit_predictions": {
@@ -120,6 +96,7 @@
     "show": true,
     "show_nav_history_buttons": false,
     "show_tab_bar_buttons": false,
+    "show_pinned_tabs_in_separate_row": true,
   },
   "toolbar": {
     "breadcrumbs": false,

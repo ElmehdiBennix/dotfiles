@@ -1,262 +1,230 @@
-wwwwwwwwwwwwwwwwwwwwwwwwwwwwww# =============================================================================
-# SHELL & TERMINAL POWER TOOLS
 # =============================================================================
-zsh                          # The shell
-fastfetch                    # System information display
-btop                         # Resource monitor with TUI
-tmux                         # Terminal multiplexer
-stow                         # Secure dotfile management
-eza                          # Modern replacement for 'ls'
-zoxide                       # Smarter 'cd' with memory
-fd
-bat                          # Cat clone with syntax highlighting
-ripgrep                      # Faster replacement for 'grep'
-nvim                         # Extensible text editor
-fzf                          # Command-line fuzzy finder
-jq                           # Command-line JSON processor
-yazi                         # file manager
-tldr
-gdu                         # Intuitive version of 'du'
-nvtop                        # GPU task monitor
-
-
-sysfs-utils
-foliate
-coolercontrol
-adw-gtk-theme
-
-xorg-xhost
-proton-vpn-gtk-app
-tailscale
-logseq
-
-# =============================================================================
-# DEVELOPMENT STACK
-# =============================================================================
-mise                         # tool for handelling dev env
-github-cli                   # GitHub CLI tool
-git                          # Distributed version control system
-git revert history           # rever history and rewrite it
-git dash
-lazygit                      # Simple terminal UI for git commands
-lazydocker                   # Terminal UI for docker
-docker                       # Container runtime engine
-docker-buildx                # Docker CLI plugin for extended build capabilities
-docker-compose               # Define and run multi-container applications
-pnpm                         # Fast, disk space efficient package manager
-nodejs                       # JavaScript runtime environment
-gcc                          # GNU Compiler Collection (C/C++)
-make                         # Utility for directing compilation
-python                       # Python 3 interpreter
-python-pip                   # Package installer for Python
-python-pipx                  # Install and run Python applications in isolated environments
-posting                      # TUI HTTP API client (Postman alternative)
-openCode                     # Open source code editor
-openclaw                     # Open source game engine reimplementation
-cloudflared
-
-# =============================================================================
-# THE HYPRLAND DESKTOP ENVIRONMENT
+# SYSTEM / PACKAGE MANAGEMENT
 # =============================================================================
 
+# Login manager
+ly                                  # TUI display manager
 
+# Package management
+paru                                # AUR helper and pacman wrapper
+nix                                 # purely functional package manager
 
-tesseract
-tesseract-data-eng           # OCR tool to extract text from screen selection
-wl-clipboard                 # Command-line copy/paste utilities
-
-
-niri
-noctalia
-vicinae-bin                  # Application launcher
-
-wlctl                        # Terminal UI for Wi-Fi management
-bluetui                      # Terminal UI for Bluetooth
-wiremix                      # Terminal UI for Audio (PipeWire/Pulse)
-
-nirimon                      # Dynamic monitor management tool or TUI alternative
-nirinit
-nirius
+# System information
+fastfetch                           # system information display
+btop                                # resource monitor TUI
+nvtop                               # GPU monitor TUI
+speedtest-go-bin                    # [AUR] network speed test (Go)
 
 # =============================================================================
-# THEMES & FONTS (all good)
-# =============================================================================
-awww                         # Animated wallpaper daemon
-
-qt5-wayland                  # Qt5 Wayland integration platform
-qt6-wayland                  # Qt6 Wayland integration platform
-
-nwg-look                     # GTK3 settings editor for Wayland
-qt5ct-kde                    # Qt5 configuration tool
-qt6ct-kde                    # Qt6 configuration tool
-
-ttf-jetbrains-mono-nerd      # nerd font
-ttf-apple-emoji              # emoji font
-bibata-cursor-theme-bin      # cursor theme
-colloid-icon-theme-git       # icon theme
-
-# =============================================================================
-# SYSTEM CONFIG OPTIONS & TRAYS
-# =============================================================================
-easyeffects                  # System-wide audio equalizer and effects
-qpwgraph                     # input and output for redircting audio into apps
-udiskie                      # Automounter for removable media
-kdeconnect                   # Integration between phone and computer
-
-updog                        # Simple HTTP server for file sharing via QR code
-syncthing                    # Continuous file synchronization
-syncthing-tray               # System tray icon for Syncthing
-sunshine                     # Self-hosted game stream host
-sunshine-tray                # System tray GUI for Sunshine
-
-# =============================================================================
-# APPS
-# =============================================================================
-# Must Have
-ghostty                      # GPU-accelerated terminal emulator
-nautilus                     # GNOME file manager
-file-roller                  # Archive manager for GNOME
-sushi                        # Quick previewer for Nautilus
-zen-browser                  # High-performance privacy-focused browser
-mpv                          # Command line video player
-
-
-zathura                      # Highly customizable document viewer
-zathura-pdf-mupdf            # PDF support for Zathura
-gvfs-mtp                     # Virtual filesystem implementation for MTP (Android)
-
-
-# General Apps
-stremio                      # Video streaming center
-helix
-vesktop                      # Custom Discord client with Vencord
-spotube                      # Open source Spotify client
-android-studio               # Integrated Development Environment for Android
-onlyoffice-bin               # Office suite compatible with MS Office
-gimp with photshop plugin
-davinci-resolve              # Professional video editing and color correction
-
-obs-studio-browser           # Software for video recording and live streaming
-obs-vkcapture
-lib32-obs-vkcapture
-
-krita                        # Digital painting and illustration
-reaper & Fmod studio         # Digital Audio Workstation and Audio Middleware
-godot                        # Open source game engine
-blender                      # 3D modeling and animation suite
-Pixelorama || Aseprite       # Pixel art editor (Free) or Aseprite (Paid/Compiled)
-qbittorrent                  # BitTorrent client
-yt-dlp                       # Command-line video downloader
-
-# Gaming
-ludusavi                     # saving game files and archiving them
-gamescope                    # Micro-compositor for gaming
-steam                        # Valve's digital distribution platform
-heroic-launcher              # Epic Games, GOG and Amazon Prime launcher
-hydra-launcher-git           # Game launcher and manager
-protonplus                   # Manager for Proton-GE and Wine versions
-KVM                          # Kernel-based Virtual Machine virtualization
-
-# =============================================================================
-# SYSTEM MAINTENANCE & UTILITIES
-# =============================================================================
-fwupd                        # Firmware update daemon
-paru                         # AUR helper and Pacman wrapper
-topgrade                     # Upgrade all system packages and tools with one command
-nixpkgs                      # Nix package manager overlay
-ly                           # TUI Display Manager (Login screen)
-auto-cpufreq                 # Automatic CPU speed and power optimizer
-snapper                      # Tool for filesystem snapshot management
-brightnessctl                # Lightweight brightness control
-ddcutil                      # Control monitor settings (brightness/contrast)
-rclone                       # Rsync for cloud storage
-
-trash-cli                    # Command line trashcan interface
-vulkan-tools                 # vkcube Diagnostic utilities for Vulkan
-libva-utils                  # vainfo Tools for VA-API (Video Acceleration)
-
-# =============================================================================
-# DISK & PARTITIONING
-# =============================================================================
-btrfs-assistant              # GUI for managing Btrfs filesystems and Snapper
-gparted                      # Partition editor
-
-# =============================================================================
-# HARDENING & SANDBOXING
-# =============================================================================
-sbctl                        # Secure Boot key manager
-microcode                    # CPU microcode updates for stability/security
-kmon                         # Linux kernel manager and activity monitor
-usbguard                     # Policy framework for USB device authorization
-apparmor                     # Mandatory Access Control system
-apparmor-profiles            # Default security profiles for AppArmor
-lynis                        # Security auditing and hardening tool
-arch-audit                   # Check installed packages for known CVEs
-Flatpak                      # Sandboxed application distribution
-flatseal                     # Permissions manager for Flatpak apps
-
-# =============================================================================
-# PASSWORDS & SECRETS
-# =============================================================================
-keepassxc                    # Offline password manager
-libsecret                    # Library for storing secrets
-python-secretstorage         # Python bindings for FreeDesktop Secret Service
-sops                         # Secrets operations (encryption/decryption)
-age                          # Simple, modern and secure file encryption
-
-# =============================================================================
-# NETWORK
-# =============================================================================
-miniupnpc                    # UPnP client library for port mapping
-portmaster                   # FIRE WALL
-dnscrypt-proxy               # Encrypted DNS proxy (DNS-over-HTTPS)
-openssh                      # Secure Shell for remote login
-fail2ban                     # Ban IPs capable of brute force attacks
-tailscale                    # Zero config Mesh VPN
-speedtest                    # Command line internet speed test
-bandwhich                    # Terminal bandwidth utilization monitor
-trippy                       # Network diagnostic tool (visual traceroute)
-avahi                        # Service discovery (mDNS/DNS-SD)
-nss-mdns                     # Hostname resolution via mDNS
-
-
-
-
-
-
-
-# =============================================================================
-# ===============================> OPTIONAL <==================================
-# =============================================================================
-# HACKING
-# =============================================================================
-tor                          # Anonymizing overlay network
-nmap                         # Network discovery and security auditing
-searchsploit                 # Command line search for Exploit-DB
-metasploit                   # Penetration testing framework
-Wireshark                    # Network protocol analyzer
-hping3                       # Packet generator and analyzer
-Fluxion                      # WPA social engineering attack tool
-bettercap                    # Network attack and monitoring framework
-Aircrack-ng                  # WiFi security assessment tools
-Wifite2                      # Automated wireless attack tool
-Airgeddon                    # Multi-use wireless security auditor
-Hashcat                      # Advanced password recovery utility
-
-# =============================================================================
-# NVIDIA & HARDWARE
+# SECURITY / NETWORKING / FIREWALL / POWER
 # =============================================================================
 
-egl-wayland
-libva-nvidia-driver
-nvidia-vaapi-driver          # VA-API implementation for NVDEC (Firefox)
+fprintd                             # [Laptop] fingerprint reader support
 
+arch-audit                          # check installed packages against Arch CVEs
+ufw                                 # simple host firewall
+ufw-extras                          # [OPTIONAL] extra UFW application profiles
+nftables                            # nft firewall CLI (pvpn-go kill switch)
 
+auto-cpufreq                        # [Laptop] automatic CPU governor
+power-profiles-daemon               # [Desktop] power profile switching
 
+# use DNSOverTLS=yes in systemd-resolved
 
-libappindicator
+# =============================================================================
+# SERVICES
+# =============================================================================
 
-tui keyboard               # On-screen keyboard for Wayland
-dashboard scipt for pomodor and calender and todo etc
+openssh                             # SSH server/client
+sshfs                               # [OPTIONAL] mount remote filesystems over SSH
+sunshine                            # self-hosted game streaming host (Moonlight)
+tailscale                           # private mesh VPN
+syncthing                           # continuous file synchronization
 
-| timer and clock and add desktop enty for windows reboot
+pvpn-go                             # [AUR] Proton VPN TUI client + daemon (no GTK/keyring)
+wireguard-tools                     # [OPTIONAL] wg/wg-quick CLI for WireGuard inspection
+
+# =============================================================================
+# SHELL / TERMINAL
+# =============================================================================
+
+zsh                                 # interactive shell
+tmux                                # terminal multiplexer
+stow                                # symlink-based dotfile management
+fzf                                 # fuzzy finder
+zoxide                              # smarter cd with directory history
+eza                                 # modern ls replacement
+jq                                  # JSON processor
+tealdeer                            # tldr client
+bat                                 # cat with syntax highlighting
+
+wl-clipboard                        # wl-copy/wl-paste clipboard tools
+tesseract                           # OCR engine
+tesseract-data-eng                  # [OPTIONAL] English language data for tesseract
+
+yazi                                # TUI file manager
+neovim                              # terminal editor
+
+opencode                            # terminal AI coding agent
+hermes-agent-bin                    # [AUR] local AI agent/orchestration
+
+git                                 # version control
+github-cli                          # GitHub CLI
+lazygit                             # TUI for git
+gh-dash-bin                         # [AUR] GitHub dashboard TUI
+
+wget                                # HTTP downloader
+curlie                              # curl wrapper with HTTPie syntax
+yt-dlp                              # video/audio downloader
+scrcpy                              # control Android devices over USB/Wi-Fi
+7zip                                # 7z archive tool
+
+# =============================================================================
+# CONTAINERS / VIRTUALIZATION / DEV ENVIRONMENTS
+# =============================================================================
+
+make                                # build automation
+sops                                # encrypted secrets in git
+age                                 # modern file encryption
+
+packer                              # HashiCorp image builder
+vagrant                             # [AUR] VM environment manager
+
+lazydocker                          # TUI for Docker
+docker                              # container runtime
+docker-buildx                       # Docker build extensions
+docker-compose                      # Compose v2 for multi-container apps
+nvidia-container-toolkit            # GPU access for Docker containers
+
+qemu-desktop                        # QEMU/KVM emulator
+libvirt                             # virtualization API/daemon
+virt-manager                        # VM GUI
+edk2-ovmf                           # UEFI firmware for VMs
+dnsmasq                             # DHCP/DNS for libvirt
+iptables                            # nftables-backed iptables (provides iptables-nft)
+dmidecode                           # hardware info from DMI/SMBIOS
+
+swtpm                               # [OPTIONAL] software TPM for VMs
+openbsd-netcat                      # netcat (nc)
+nfs-utils                           # NFS client/server tools
+
+# =============================================================================
+# NIRI DESKTOP / SESSION / PORTALS / THEMING
+# =============================================================================
+
+niri                                # scrollable-tiling Wayland compositor
+xwayland-satellite                  # run X11 apps on niri without a full X server
+xdg-desktop-portal-gnome            # portal implementation for niri
+awww                                # animated wallpaper daemon
+noctalia                            # desktop shell/bar
+vicinae-bin                         # [AUR] application launcher
+
+nwg-look                            # GTK appearance/settings editor for Wayland
+qt5ct                               # Qt5 configuration tool
+qt6ct                               # Qt6 configuration tool
+qt5-wayland                         # Qt5 Wayland platform plugin
+qt6-wayland                         # Qt6 Wayland platform plugin
+adw-gtk-theme                       # libadwaita-style GTK theme
+
+ttf-apple-emoji                     # [AUR] Apple emoji font
+bibata-cursor-theme                 # Bibata cursor theme
+colloid-icon-theme-git              # [AUR] Colloid icon theme
+ttf-jetbrains-mono-nerd             # JetBrains Mono Nerd Font
+
+nirius                              # [AUR] niri IPC helpers (niriusd)
+nirinit                             # [AUR] app launcher/autostart database
+
+nautilus                            # GNOME file manager
+file-roller                         # archive manager
+ffmpegthumbnailer                   # [OPTIONAL] video thumbnails for file managers
+libheif                             # [OPTIONAL] HEIF/HEIC image support
+gvfs-mtp                            # [OPTIONAL] MTP support (Android) for GVFS
+gvfs-afc                            # [OPTIONAL] AFC support (iOS) for GVFS
+gvfs-gphoto2                        # [OPTIONAL] PTP/gPhoto2 support for GVFS
+
+foliate                             # ebook reader
+swayimg                             # Wayland image viewer
+mpv                                 # video player
+zathura                             # document/PDF viewer
+zathura-pdf-mupdf                   # [OPTIONAL] PDF/ePub/XPS backend for zathura
+
+ghostty                             # GPU-accelerated terminal
+zed                                 # GUI code editor
+keepassxc                           # offline password manager
+zen-browser-bin                     # privacy-focused Firefox-based browser
+vesktop-bin                         # Discord client with Vencord
+spotify                             # [AUR] official Spotify client
+spicetify-cli                       # [AUR] Spotify theming CLI
+spicetify-marketplace-bin
+stremio-enhanced-bin                # [AUR] Stremio streaming client
+kdeconnect                          # phone integration and notifications
+openrgb                             # RGB device control
+qbittorrent                         # BitTorrent client
+
+# =============================================================================
+# WIFI / BLUETOOTH / AUDIO / DISPLAY
+# =============================================================================
+
+wlctl-bin                           # [AUR] Wi-Fi management TUI
+bluetui                             # Bluetooth TUI
+
+wiremix                             # PipeWire TUI mixer
+qpwgraph                            # graphical PipeWire patchbay
+easyeffects                         # system-wide EQ and audio effects
+
+nirimon-bin                         # [AUR] monitor configuration TUI
+brightnessctl                       # [Laptop] internal display brightness control
+ddcutil                             # [Desktop] external monitor DDC/CI control
+
+# =============================================================================
+# DISK MANAGEMENT / STORAGE
+# =============================================================================
+
+btrfs-assistant                     # GUI for btrfs/snapper management
+gnome-disk-utility                  # disk/partition/ISO/SMART/LUKS GUI
+dosfstools                          # FAT filesystem tools (mkfs.fat/fsck.fat)
+ntfsprogs                           # NTFS tools (mkntfs/ntfsfix/ntfsresize)
+exfatprogs                          # exFAT filesystem tools
+
+duf                                 # disk usage TUI
+gdu                                 # fast disk usage TUI
+udiskie                             # automount on insert + notifications
+rclone                              # cloud storage sync
+
+# =============================================================================
+# CREATIVE / PRODUCTION
+# =============================================================================
+
+inkscape                            # vector graphics/logo editing
+logseq-desktop-bin                  # [AUR] local-first note taking
+onlyoffice-bin                      # MS Office-compatible office suite
+photogimp                           # [AUR] Photoshop-like GIMP UI/plugins
+kdenlive                            # video editor
+reaper                              # digital audio workstation
+krita                               # digital painting/illustration
+losslesscut-bin                     # [AUR] lossless video/audio cutter
+
+# blender                           # [OPTIONAL] 3D modeling/animation
+# pixelorama                        # [AUR] [OPTIONAL] sprite/pixel-art editor
+# godot                             # [OPTIONAL] game engine
+# android-studio                    # [AUR] [OPTIONAL] Android IDE
+
+# =============================================================================
+# GAMING RUNTIME
+# =============================================================================
+
+goverlay                            # GUI for MangoHud configuration
+gamescope                           # micro-compositor for gaming and HDR
+gamemode                            # temporary performance mode for games
+lib32-gamemode                      # [OPTIONAL] 32-bit gamemode for Steam games
+
+steam                               # Valve's game platform
+hydra-launcher-bin                  # [AUR] Hydra game launcher
+
+bottles                             # [AUR] [OPTIONAL] Windows app manager
+protonplus                          # Proton-GE/Wine version manager
+protontricks                        # manage Proton prefixes and dependencies
+
+obs-studio-browser                  # OBS with browser-source support
+obs-vkcapture                       # [OPTIONAL] Vulkan/OpenGL game capture for OBS
+lib32-obs-vkcapture                 # [OPTIONAL] 32-bit game capture for OBS

@@ -34,9 +34,11 @@
       "system_info": false
    },
    "launcher_window": {
+      "rounding": 12,
       "opacity": 0.9,
       "client_side_decorations": {
-         "enabled": false
+         "enabled": true,
+         "border_width": 0
       },
       "compact_mode": {
          "enabled": false

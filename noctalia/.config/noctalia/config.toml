@@ -296,6 +296,7 @@ enabled = [
 ]
 
 [shell]
+corner_radius_scale = 1.0       # Default Noctalia radius scale; XL shell surfaces use 12 logical px.
 button_borders = false
 external_ip_enabled = true
 font_family = "JetBrainsMono Nerd Font Propo"

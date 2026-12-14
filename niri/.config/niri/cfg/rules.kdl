@@ -11,7 +11,7 @@
     workspace "stash"
 
     window-rule {
-        geometry-corner-radius 0 // Set every window radius to 20
+        geometry-corner-radius 12 // Match Noctalia's default 12px corner scale.
         clip-to-geometry true
     }
 
@@ -40,6 +40,16 @@
         background-effect {
           xray false
           // blur false
+        }
+    }
+
+    // Vicinae requests background blur via ext-background-effect, and niri
+    // automatically turns that into xray (wallpaper-only) blur. Force normal
+    // blur so the launcher shows the windows behind it instead of wallpaper.
+    layer-rule {
+        match namespace="^vicinae$"
+        background-effect {
+          xray false
         }
     }
 

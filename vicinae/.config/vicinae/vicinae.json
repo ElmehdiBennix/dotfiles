@@ -37,6 +37,6 @@
     "window": {
         "csd": false,
         "opacity": 0.95,
-        "rounding": 10
+        "rounding": 12
     }
 }
