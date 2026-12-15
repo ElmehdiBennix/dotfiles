@@ -63,7 +63,7 @@ tesseract                           # OCR engine
 tesseract-data-eng                  # [OPTIONAL] English language data for tesseract
 
 yazi                                # TUI file manager
-neovim                              # terminal editor
+vim                                 # terminal editor
 
 opencode                            # terminal AI coding agent
 hermes-agent-bin                    # [AUR] local AI agent/orchestration
@@ -127,6 +127,9 @@ qt6-wayland                         # Qt6 Wayland platform plugin
 adw-gtk-theme                       # libadwaita-style GTK theme
 
 ttf-apple-emoji                     # [AUR] Apple emoji font
+noto-fonts                          # Unicode font family for broad script coverage
+noto-fonts-cjk                      # Noto CJK (Japanese/Korean/Chinese) fonts
+noto-fonts-extra                    # Additional Noto scripts, symbols, and weights
 bibata-cursor-theme                 # Bibata cursor theme
 colloid-icon-theme-git              # [AUR] Colloid icon theme
 ttf-jetbrains-mono-nerd             # JetBrains Mono Nerd Font

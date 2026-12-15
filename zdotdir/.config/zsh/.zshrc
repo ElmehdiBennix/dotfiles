@@ -1,9 +1,9 @@
 # ~/.config/zsh/.zshrc — interactive startup.
 [[ -o interactive ]] || return
 
-# Print Fastfetch before P10k's instant-prompt preamble: one clean prompt after
-# the output, and no console-output warning. Skip it in tmux panes.
-if [[ -z ${TMUX:-} ]] && (( $+commands[fastfetch] )); then
+# Print Fastfetch before P10k's instant-prompt preamble when output is a terminal.
+# Skip it in tmux panes and when interactive shell output is redirected.
+if [[ -t 1 && -z ${TMUX:-} ]] && (( $+commands[fastfetch] )); then
   command fastfetch
 fi
 
@@ -40,9 +40,11 @@ else
 fi
 unset _ANTIDOTE_DIR _ANTIDOTE_STATIC
 
-# OSC 4 override for semantic Zsh green. This updates palette index 2 in the
-# terminal itself, keeping valid-command highlighting stable across themes.
-print -Pn '\e]4;2;#8aac8b\a'
+# OSC 4 override for semantic Zsh green. Avoid adding terminal escapes to pipes
+# or logs when an interactive shell was launched with redirected stdout.
+if [[ -t 1 ]]; then
+  print -Pn '\e]4;2;#8aac8b\a'
+fi
 
 # Modules are deliberately ordered and kept small. Hidden files (e.g. secrets)
 # are not globbed; machine-local settings belong in ~/.zshrc.local.
@@ -51,6 +53,9 @@ for _rc in "$ZDOTDIR"/.zshrc.d/[1-9][0-9]-*.zsh(N); do
 done
 unset _rc
 
-# Optional local prompt configuration, not managed by this Stow package.
+# Load managed prompt defaults first; machine-local overrides take precedence.
+[[ -r "$ZDOTDIR/.p10k.zsh" ]] && source "$ZDOTDIR/.p10k.zsh"
 [[ -r "$HOME/.p10k.zsh" ]] && source "$HOME/.p10k.zsh"
 [[ -r "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
+
+# To customize prompt, run `p10k configure` or edit "$ZDOTDIR/.p10k.zsh".

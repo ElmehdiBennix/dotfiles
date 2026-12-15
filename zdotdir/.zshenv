@@ -9,7 +9,9 @@ export XDG_STATE_HOME="${XDG_STATE_HOME:-$HOME/.local/state}"
 [[ -r "$HOME/.zshenv.local" ]] && source "$HOME/.zshenv.local"
 
 # Keep the interactive config and its modules under XDG_CONFIG_HOME.
-export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
+# Zsh uses this in-process; don't export it to session managers or child apps.
+ZDOTDIR="$XDG_CONFIG_HOME/zsh"
+typeset +x ZDOTDIR
 
 # Add common per-user command directories without duplicating PATH entries.
 typeset -gU path

@@ -1,5 +1,7 @@
 # Emacs-style navigation with editor-like selection support.
-# Alt chords are used for word/line actions so tmux can keep Ctrl chords for panes.
+# Ctrl-arrow bindings restore the navigation shortcuts from zsh_old; Alt chords
+# remain available as aliases. Tmux uses Alt-arrow for pane navigation.
+zle_highlight=(region:bg=blue)
 
 _start_selection() {
   (( REGION_ACTIVE )) || zle set-mark-command
@@ -14,12 +16,23 @@ for _move in \
   forward-char backward-char forward-word backward-word \
   beginning-of-line end-of-line \
   beginning-of-buffer-or-history end-of-buffer-or-history; do
-  eval "function ${_move}-select() { _start_selection; zle ${_move} }"
-  eval "function ${_move}-clear() { _clear_selection; zle ${_move} }"
+  eval "function ${_move}-select() { _start_selection; zle .${_move} }"
+  eval "function ${_move}-clear() { _clear_selection; zle .${_move} }"
   zle -N "${_move}-select"
   zle -N "${_move}-clear"
 done
 unset _move
+
+# Preserve autosuggestion acceptance for the cursor-motion widgets wrapped above.
+# The plugin rebinds widgets at each prompt, so register these before then.
+if (( $+widgets[autosuggest-accept] )); then
+  typeset -ga ZSH_AUTOSUGGEST_ACCEPT_WIDGETS
+  typeset -ga ZSH_AUTOSUGGEST_PARTIAL_ACCEPT_WIDGETS
+  typeset -ga ZSH_AUTOSUGGEST_IGNORE_WIDGETS
+  ZSH_AUTOSUGGEST_ACCEPT_WIDGETS+=(forward-char-clear end-of-line-clear)
+  ZSH_AUTOSUGGEST_PARTIAL_ACCEPT_WIDGETS+=(forward-word-clear)
+  ZSH_AUTOSUGGEST_IGNORE_WIDGETS+=(fzf-history-widget)
+fi
 
 # Delete an active selection as a unit; otherwise delete one character.
 smart-delete() {
@@ -41,7 +54,12 @@ bindkey '^[OD' backward-char-clear
 bindkey '^[[1;2C' forward-char-select
 bindkey '^[[1;2D' backward-char-select
 
-# Alt+Left/Right move by word; Alt+Up/Down move to command boundaries.
+# Ctrl+Left/Right move by word; Ctrl+Up/Down move to command boundaries.
+# Keep Alt variants as aliases for terminals or multiplexers that prefer them.
+bindkey '^[[1;5C' forward-word-clear
+bindkey '^[[1;5D' backward-word-clear
+bindkey '^[[1;5A' beginning-of-line-clear
+bindkey '^[[1;5B' end-of-line-clear
 bindkey '^[[1;3C' forward-word-clear
 bindkey '^[[1;3D' backward-word-clear
 bindkey '^[[1;3A' beginning-of-line-clear
@@ -49,14 +67,22 @@ bindkey '^[[1;3B' end-of-line-clear
 bindkey '^[f' forward-word-clear
 bindkey '^[b' backward-word-clear
 
-# Alt+Shift+arrows select by word or to the command boundary.
+# Ctrl+Shift+arrows select by word or to the command boundary.
+bindkey '^[[1;6C' forward-word-select
+bindkey '^[[1;6D' backward-word-select
+bindkey '^[[1;6A' beginning-of-line-select
+bindkey '^[[1;6B' end-of-line-select
+# Alt+Shift aliases.
 bindkey '^[[1;4C' forward-word-select
 bindkey '^[[1;4D' backward-word-select
 bindkey '^[[1;4A' beginning-of-line-select
 bindkey '^[[1;4B' end-of-line-select
 
-# Alt+Backspace / Alt+Delete remove a word; unmodified keys handle characters.
+# Ctrl+Backspace / Ctrl+Delete remove a word; unmodified keys handle characters.
 bindkey '^?' smart-backspace
+bindkey '^H' backward-kill-word
+bindkey '^[[3;5~' kill-word
+# Alt word-deletion aliases and terminal-specific CSI-u variants.
 bindkey '^[^?' backward-kill-word
 bindkey '^[^H' backward-kill-word
 bindkey '^[[127;3u' backward-kill-word
@@ -70,4 +96,9 @@ if (( $+widgets[history-substring-search-up] )); then
   bindkey '^[OA' history-substring-search-up
   bindkey '^[[B' history-substring-search-down
   bindkey '^[OB' history-substring-search-down
+fi
+
+# Keep Ctrl-R on fzf history search after all plugins and custom widgets load.
+if (( $+widgets[fzf-history-widget] )); then
+  bindkey -M emacs '^R' fzf-history-widget
 fi

@@ -1,8 +1,6 @@
 # Sensible defaults that fall back cleanly when optional tools are absent.
 if (( ! $+parameters[EDITOR] )); then
-  if (( $+commands[nvim] )); then
-    export EDITOR=nvim VISUAL=nvim
-  elif (( $+commands[vim] )); then
+  if (( $+commands[vim] )); then
     export EDITOR=vim VISUAL=vim
   else
     export EDITOR=vi VISUAL=vi
@@ -27,7 +25,11 @@ if (( $+commands[zoxide] )); then
 fi
 
 # Install fzf's shell keybindings/completion only when fzf is present.
-if [[ -o zle && -t 0 && -t 1 ]] && (( $+commands[fzf] )); then
+if [[ -o zle ]] && (( $+commands[fzf] )); then
+  # Compact, bottom-up history picker; retain terminal colors for theme matching.
+  if (( ! $+parameters[FZF_CTRL_R_OPTS] )); then
+    export FZF_CTRL_R_OPTS="--height=60% --layout=reverse --border=rounded --border-label=' History ' --info=inline-right --prompt=''"
+  fi
   eval "$(fzf --zsh)"
 fi
 

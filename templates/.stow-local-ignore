@@ -1,0 +1,3 @@
+# Templates are reference files for manual copying, not live config paths.
+^/keepassxc$
+^/vscode$

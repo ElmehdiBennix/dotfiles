@@ -2,7 +2,22 @@
   // ##########################################################
   // THEME & APPEARANCE
   // ##########################################################
-  "disable_ai": true,
+  "agent": {
+    "favorite_models": [],
+    "single_file_review": true,
+    "model_parameters": []
+  },
+  "agent_servers": {
+    "OpenCode": {
+      "type": "custom",
+      "command": "opencode",
+      "args": [
+        "acp"
+      ]
+    }
+  },
+  "base_keymap": "VSCode",
+  "disable_ai": false,
   "telemetry": {
     "diagnostics": false,
     "metrics": false,

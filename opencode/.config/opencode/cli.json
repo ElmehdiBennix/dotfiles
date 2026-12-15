@@ -18,12 +18,13 @@
     "tps": true,
     "new_location": "launch",
     "permissions": "prompt",
-    "submit_scroll": "bottom"
+    "submit_scroll": "bottom",
+    "verbosity": "low"
   },
   "tabs": {
-    "mode": "on",
+    "mode": "auto",
     "scope": "global",
-    "layout": "horizontal",
+    "layout": "vertical",
     "indicators": "status"
   },
   "diffs": {
@@ -31,5 +32,9 @@
     "wrap": "word",
     "tree": true,
     "view": "auto"
+  },
+  "terminal": {
+    "copy": "select",
+    "title": true
   }
 }
