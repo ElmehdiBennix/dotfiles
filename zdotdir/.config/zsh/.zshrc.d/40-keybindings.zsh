@@ -98,6 +98,10 @@ if (( $+widgets[history-substring-search-up] )); then
   bindkey '^[OB' history-substring-search-down
 fi
 
+# PageUp/PageDown jump to the start/end of the history buffer.
+bindkey '^[[5~' beginning-of-buffer-or-history
+bindkey '^[[6~' end-of-buffer-or-history
+
 # Keep Ctrl-R on fzf history search after all plugins and custom widgets load.
 if (( $+widgets[fzf-history-widget] )); then
   bindkey -M emacs '^R' fzf-history-widget

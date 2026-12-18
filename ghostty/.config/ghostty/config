@@ -1,6 +1,6 @@
 # Give each Ghostty window an independent tmux session instead of attaching
 # every terminal to the same session (which shares the active window).
-command = tmux new-session
+command = zsh
 
 theme = noctalia
 
